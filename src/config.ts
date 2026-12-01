@@ -11,8 +11,8 @@ import type {
 import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
-	title: "Fumika",
-	subtitle: "Demo Site",
+	title: "Umino Erika's Home",
+	subtitle: "My land of discovery",
 	lang: "en", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	// Leave it empty `[]` if want disable multi-languages. It can be sorted by array order
 	supportedLangs: [
@@ -35,12 +35,12 @@ export const siteConfig: SiteConfig = {
 	},
 	banner: {
 		enable: true,
-		src: "assets/images/demo-banner.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+		src: "assets/images/banner.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 		position: "center", // Equivalent to object-position, only supports 'top', 'center', 'bottom'. 'center' by default
 		credit: {
 			enable: true, // Display the credit text of the banner image
-			text: "畑乃おいも / Hatano Oimo", // Credit text to be displayed
-			url: "https://www.pixiv.net/en/artworks/124171254", // (Optional) URL link to the original artwork or artist's page
+			text: "Umino Erika, on Pixiv", // Credit text to be displayed
+			url: "https://www.pixiv.net/en/users/79897553", // (Optional) URL link to the original artwork or artist's page
 		},
 	},
 	toc: {
@@ -57,7 +57,7 @@ export const siteConfig: SiteConfig = {
 	],
 	ogImage: {
 		useDefault: true,
-		defaultSrc: "/media/images/banner.jpg",
+		defaultSrc: "/media/images/banner.png",
 	},
 };
 
@@ -76,9 +76,9 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/demo-avatar.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "Fumika",
-	bio: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+	avatar: "assets/images/avatar.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	name: "Umino Erika",
+	bio: "I am just a fish, waiting to draw",
 	links: [
 		{
 			name: "X",
@@ -95,7 +95,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
-			url: "https://github.com/iyanarmanda/fumika",
+			url: "https://github.com/uminoerika",
 		},
 	],
 };
@@ -141,6 +141,6 @@ export const analyticsConfig: AnalyticsConfig = {
 
 // Deploy configuration (Netlify, GitHub Pages, Coludflared, etc)
 export const deployConfig: DeployConfig = {
-	siteUrl: "https://fumika-demo.netlify.app",
+	siteUrl: "https://uminoerika.github.io",
 	baseUrl: "/",
 };
