@@ -2,6 +2,8 @@
 	{
 		"id": "rinalab",
 		"siteTitle": "RINALAB",
-		"siteDesc": "Private and Personal Laboratory"
+		"siteDesc": "Private and Personal Laboratory",
+		"siteUrl": "https://rl-rinalab.github.io",
+		"siteIcon": "../public/media/RHINELOGO.png"
 	}
 ]
