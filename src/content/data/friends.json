@@ -4,6 +4,6 @@
 		"siteTitle": "RINALAB",
 		"siteDesc": "Private and Personal Laboratory",
 		"siteUrl": "https://rl-rinalab.github.io",
-		"siteIcon": "./public/media/RHINELOGO.png"
+		"siteIcon": "/public/media/RHINELOGO.png"
 	}
 ]
